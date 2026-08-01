@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshMart Grocery - Online Grocery Portal</title>
+<!-- Linking our own CSS file -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="nav-container">
+
+      <!-- Logo / Store Name -->
+      <div class="logo">FreshMart <span>Grocery</span></div>
+
+      <!-- Hamburger icon for mobile menu -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Navigation links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Search bar + Cart -->
+      <div class="nav-right">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <div class="cart-info">
+          🛒 Cart: <span id="cartCount">0</span>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="home" class="hero">
+    <h1>Welcome to FreshMart Grocery</h1>
+    <p>Fresh Vegetables, Fruits & Daily Essentials Delivered With Care</p>
+
+    <!-- Simple Image Slider -->
+    <div class="slider">
+      <div class="slides" id="slides">
+        <div class="slide" style="background:#a5d6a7;">🥦 Fresh Vegetables</div>
+        <div class="slide" style="background:#ffcc80;">🍊 Fresh Fruits</div>
+        <div class="slide" style="background:#90caf9;">🥛 Dairy Products</div>
+        <div class="slide" style="background:#ef9a9a;">🍪 Tasty Snacks</div>
+      </div>
+      <button class="slider-btn prev" onclick="prevSlide()">&#10094;</button>
+      <button class="slider-btn next" onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PRODUCTS (on home page) ============ -->
+  <section class="featured">
+    <h2>Featured Products</h2>
+    <div class="product-grid" id="featuredGrid">
+      <!-- Featured product cards will be added dynamically by JavaScript -->
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="about">
+    <h2>About FreshMart Grocery</h2>
+    <p>
+      FreshMart Grocery is a local online grocery portal that brings fresh fruits,
+      vegetables, dairy products, and daily essentials right to your screen.
+      This project is built as a demo college portal to show how a simple
+      grocery e-commerce style website can work using only HTML, CSS and JavaScript.
+    </p>
+
+    <div class="about-boxes">
+      <div class="about-box">
+        <h3>Our Mission</h3>
+        <p>To provide fresh and affordable groceries to every household with honesty and care.</p>
+      </div>
+      <div class="about-box">
+        <h3>Why Choose Us?</h3>
+        <p>Fresh quality products, simple ordering, friendly prices, and a clean easy-to-use website.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS SECTION ============ -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <p class="products-note">Use the search bar above to filter products by name.</p>
+    <div class="product-grid" id="productGrid">
+      <!-- Product cards are generated dynamically using JavaScript (see script.js) -->
+    </div>
+    <p id="noResult" class="no-result" style="display:none;">No products found.</p>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section id="gallery" class="gallery">
+    <h2>Store Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item" style="background:#c8e6c9;">🏪 Store Front</div>
+      <div class="gallery-item" style="background:#fff59d;">🍌 Fruit Section</div>
+      <div class="gallery-item" style="background:#b3e5fc;">🥕 Vegetable Rack</div>
+      <div class="gallery-item" style="background:#ffccbc;">🧀 Dairy Corner</div>
+      <div class="gallery-item" style="background:#d1c4e9;">🛍️ Billing Counter</div>
+      <div class="gallery-item" style="background:#f8bbd0;">📦 Packed Groceries</div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" novalidate>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email</label>
+      <input type="text" id="email" placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" placeholder="Enter 10 digit phone number">
+      <span class="error" id="phoneError"></span>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+      <span class="error" id="messageError"></span>
+
+      <button type="submit">Send Message</button>
+      <p class="success" id="successMsg" style="display:none;">
+        ✅ Message sent successfully! We will contact you soon.
+      </p>
+    </form>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div>
+        <h3>FreshMart Grocery</h3>
+        <p>Your trusted online grocery portal.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h4>Contact Info</h4>
+        <p>📍 123 Market Street, Jaipur</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ support@freshmart.com</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 FreshMart Grocery. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Linking our own JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+/* ==========================================
+   FreshMart Grocery - style.css
+   Simple beginner-friendly CSS
+   Colors used: green, white, light gray, orange
+========================================== */
+
+/* Reset some default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+h2 {
+  text-align: center;
+  color: #2e7d32; /* main green color */
+  margin-bottom: 20px;
+}
+
+/* ============ NAVBAR ============ */
+.navbar {
+  background-color: #2e7d32; /* green */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffb74d; /* orange accent */
+}
+
+/* Nav links - flexbox row */
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #ffb74d;
+}
+
+/* Search bar and cart */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#searchInput {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.cart-info {
+  color: white;
+  background: #ffb74d;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Hamburger menu icon - hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
+
+/* ============ HERO SECTION ============ */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: white;
+}
+
+.hero h1 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+/* Image Slider */
+.slider {
+  position: relative;
+  max-width: 700px;
+  margin: 20px auto 0 auto;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ============ PRODUCT GRID (used in Featured + Products section) ============ */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  padding: 15px;
+}
+
+.product-image {
+  height: 100px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.product-card h4 {
+  margin: 5px 0;
+}
+
+.price {
+  color: #2e7d32;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  background: #ffb74d;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background: #fb8c00;
+}
+
+.featured {
+  padding: 20px 0;
+}
+
+.products {
+  padding: 20px 0;
+  background: #eeeeee;
+}
+
+.products-note {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+.no-result {
+  text-align: center;
+  color: #d32f2f;
+  padding: 20px;
+}
+
+/* ============ ABOUT SECTION ============ */
+.about {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.about-box {
+  background: white;
+  border-left: 5px solid #2e7d32;
+  padding: 15px 20px;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+/* ============ GALLERY SECTION ============ */
+.gallery {
+  padding: 40px 20px;
+  background: #eeeeee;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  height: 120px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ============ CONTACT SECTION ============ */
+.contact {
+  padding: 40px 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact label {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 13px;
+  min-height: 16px;
+}
+
+.contact button {
+  margin-top: 15px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact button:hover {
+  background: #1b5e20;
+}
+
+.success {
+  color: #2e7d32;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  background: #1b5e20;
+  color: white;
+  padding: 30px 20px 10px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 10px;
+  color: #ffb74d;
+}
+
+.footer a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.footer a:hover {
+  color: #ffb74d;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 10px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN (Media Queries)
+========================================== */
+
+/* Tablet and Mobile screens */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: flex; /* show hamburger icon */
+  }
+
+  .nav-links {
+    display: none; /* hide links by default on mobile */
+    flex-direction: column;
+    background: #2e7d32;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex; /* shown when hamburger is clicked */
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+
+  #searchInput {
+    flex: 1;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 22px;
+  }
+
+  .slide {
+    font-size: 18px;
+    height: 180px;
+  }
+}

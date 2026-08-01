@@ -1,0 +1,1 @@
+This folder is for your own product/gallery images (e.g. apple.jpg, banana.jpg, store1.jpg). The project currently uses emoji placeholders in style.css/script.js, so it works fine even if this folder stays empty.
